@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Redirigiendo...</title>
+<meta http-equiv="refresh" content="2;url=https://www.falabella.com/falabella-cl/page/moda-hombre">
+</head><body>
+<p>Redirigiendo... si no avanza, <a href="https://www.falabella.com/falabella-cl/page/moda-hombre">haz clic aquí</a>.</p>
+<script>
+  fetch("../../config.json", { cache: "no-store" })
+    .then((r) => r.json())
+    .then((c) => location.replace((c.destinos_por_pagina || {})["2"] || c.destino_por_defecto || "https://www.falabella.com/falabella-cl/page/moda-hombre"))
+    .catch(() => location.replace("https://www.falabella.com/falabella-cl/page/moda-hombre"));
+</script>
+</body></html>
